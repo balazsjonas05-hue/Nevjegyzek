@@ -1,0 +1,186 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+    color: #333;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #252525;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+header p {
+    color: #cccccc;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.form-section,
+.contacts-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2874a6;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 12px 18px;
+    background-color: #252525;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+.cancel-button {
+    background-color: #777;
+}
+
+.cancel-button:hover {
+    background-color: #555;
+}
+
+.contact-summary {
+    margin-bottom: 15px;
+    color: #666;
+    font-size: 14px;
+}
+
+#searchInput {
+    margin-bottom: 20px;
+}
+
+.contact-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.contact-card h3 {
+    margin-bottom: 12px;
+    color: #252525;
+}
+
+.contact-card p {
+    margin: 7px 0;
+    color: #555;
+}
+
+.contact-card button {
+    margin-right: 8px;
+}
+
+.delete-button {
+    background-color: #c0392b;
+}
+
+.delete-button:hover {
+    background-color: #962d22;
+}
+
+.edit-button {
+    background-color: #2874a6;
+}
+
+.edit-button:hover {
+    background-color: #1d5b82;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    .form-section,
+    .contacts-section {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .form-buttons button {
+        width: 100%;
+    }
+}

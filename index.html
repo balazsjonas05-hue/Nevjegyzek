@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Névjegyzék alkalmazás</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Névjegyzék</h1>
+        <p>Kapcsolataid egyszerű kezelése</p>
+    </header>
+
+    <main class="container">
+
+        <section class="form-section">
+            <h2>Új névjegy hozzáadása</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Teljes név:</label>
+                <input type="text" id="name"
+                    placeholder="Név megadása" required>
+
+                <label for="phone">Telefonszám:</label>
+                <input type="tel" id="phone"
+                    placeholder="Telefonszám megadása" required>
+
+                <label for="email">E-mail cím:</label>
+                <input type="email" id="email"
+                    placeholder="E-mail cím megadása">
+
+                <label for="address">Lakcím:</label>
+                <input type="text" id="address"
+                    placeholder="Lakcím megadása">
+
+                <div class="form-buttons">
+                    <button type="submit" id="submitButton">
+                        Névjegy mentése
+                    </button>
+
+                    <button type="button" id="cancelButton"
+                        class="cancel-button" hidden>
+                        Mégse
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <section class="contacts-section">
+
+            <h2>Mentett névjegyek</h2>
+
+            <div class="contact-summary">
+                <p id="contactCount">Összes névjegy: 0</p>
+            </div>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Keresés név, telefon, e-mail vagy cím alapján..."
+            >
+
+            <div id="contactList">
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Névjegyzék alkalmazás | Projektlabor 1</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
